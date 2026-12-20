@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-20T14:44:01Z",
-  "timestamp": 1797777841,
+  "updated_at": "2026-12-20T15:44:45Z",
+  "timestamp": 1797781485,
   "tool": "losfer-wrt-gittools 1.2.0",
-  "result": "partial",
-  "target": {"url": "https://github.com/Mr-losfer/losfer", "code": "000", "ms": "0"},
+  "result": "ok",
+  "target": {"url": "https://github.com/Mr-losfer/losfer", "code": "200", "ms": "1936"},
   "hosts_count": 9,
   "domains": [
-    {"domain": "github.com", "ip": "4.237.22.38", "lat": "1477", "https": "ok", "ping": "fail"},
-    {"domain": "api.github.com", "ip": "20.205.243.168", "lat": "1047", "https": "ok", "ping": "ok"},
-    {"domain": "codeload.github.com", "ip": "57.155.223.241", "lat": "1018", "https": "ok", "ping": "ok"},
-    {"domain": "raw.githubusercontent.com", "ip": "185.199.108.133", "lat": "", "https": "fail", "ping": "ok"},
-    {"domain": "objects.githubusercontent.com", "ip": "185.199.108.133", "lat": "954", "https": "ok", "ping": "ok"},
-    {"domain": "github.githubassets.com", "ip": "185.199.108.215", "lat": "998", "https": "ok", "ping": "ok"},
-    {"domain": "avatars.githubusercontent.com", "ip": "185.199.109.133", "lat": "", "https": "fail", "ping": "ok"},
-    {"domain": "release-assets.githubusercontent.com", "ip": "185.199.108.133", "lat": "959", "https": "ok", "ping": "ok"},
-    {"domain": "alive.github.com", "ip": "140.82.112.25", "lat": "2748", "https": "ok", "ping": "ok"}
+    {"domain": "github.com", "ip": "4.237.22.38", "lat": "1126", "https": "ok", "ping": "ok"},
+    {"domain": "api.github.com", "ip": "20.205.243.168", "lat": "1046", "https": "ok", "ping": "ok"},
+    {"domain": "codeload.github.com", "ip": "57.155.223.241", "lat": "1026", "https": "ok", "ping": "ok"},
+    {"domain": "raw.githubusercontent.com", "ip": "185.199.108.133", "lat": "967", "https": "ok", "ping": "ok"},
+    {"domain": "objects.githubusercontent.com", "ip": "185.199.108.133", "lat": "2016", "https": "ok", "ping": "ok"},
+    {"domain": "github.githubassets.com", "ip": "185.199.108.215", "lat": "2044", "https": "ok", "ping": "ok"},
+    {"domain": "avatars.githubusercontent.com", "ip": "185.199.109.133", "lat": "994", "https": "ok", "ping": "ok"},
+    {"domain": "release-assets.githubusercontent.com", "ip": "185.199.108.133", "lat": "936", "https": "ok", "ping": "ok"},
+    {"domain": "alive.github.com", "ip": "140.82.112.25", "lat": "1228", "https": "ok", "ping": "ok"}
   ],
   "agh": {"enabled": 1, "count": 9, "last_result": "ok"}
 }
