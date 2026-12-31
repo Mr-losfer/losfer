@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31T15:59:06Z",
-  "timestamp": 1798732746,
+  "updated_at": "2026-12-31T16:32:57Z",
+  "timestamp": 1798734777,
   "tool": "losfer-wrt-gittools 1.2.0",
   "result": "partial",
-  "target": {"url": "https://github.com/Mr-losfer/losfer", "code": "200", "ms": "3435"},
+  "target": {"url": "https://github.com/Mr-losfer/losfer", "code": "200", "ms": "2069"},
   "hosts_count": 9,
   "domains": [
-    {"domain": "github.com", "ip": "4.237.22.38", "lat": "1917", "https": "ok", "ping": "ok"},
-    {"domain": "api.github.com", "ip": "20.205.243.168", "lat": "1061", "https": "ok", "ping": "ok"},
-    {"domain": "codeload.github.com", "ip": "57.155.223.241", "lat": "1091", "https": "ok", "ping": "ok"},
+    {"domain": "github.com", "ip": "4.237.22.38", "lat": "1492", "https": "ok", "ping": "ok"},
+    {"domain": "api.github.com", "ip": "20.205.243.168", "lat": "1130", "https": "ok", "ping": "ok"},
+    {"domain": "codeload.github.com", "ip": "57.155.223.241", "lat": "1087", "https": "ok", "ping": "ok"},
     {"domain": "raw.githubusercontent.com", "ip": "185.199.109.133", "lat": "", "https": "fail", "ping": "ok"},
     {"domain": "objects.githubusercontent.com", "ip": "185.199.110.133", "lat": "", "https": "fail", "ping": "ok"},
-    {"domain": "github.githubassets.com", "ip": "185.199.108.215", "lat": "1515", "https": "ok", "ping": "ok"},
-    {"domain": "avatars.githubusercontent.com", "ip": "185.199.110.133", "lat": "", "https": "fail", "ping": "fail"},
+    {"domain": "github.githubassets.com", "ip": "185.199.108.215", "lat": "1250", "https": "ok", "ping": "fail"},
+    {"domain": "avatars.githubusercontent.com", "ip": "185.199.110.133", "lat": "", "https": "fail", "ping": "ok"},
     {"domain": "release-assets.githubusercontent.com", "ip": "185.199.110.133", "lat": "", "https": "fail", "ping": "ok"},
-    {"domain": "alive.github.com", "ip": "140.82.112.25", "lat": "1231", "https": "ok", "ping": "ok"}
+    {"domain": "alive.github.com", "ip": "140.82.112.25", "lat": "1437", "https": "ok", "ping": "ok"}
   ],
   "agh": {"enabled": 1, "count": 9, "last_result": "ok"}
 }
